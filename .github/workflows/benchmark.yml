@@ -1,9 +1,9 @@
 name: Benchmark this PR
 on:
-  # `pull_request` (not `pull_request_target`) so this workflow file from the
+  # `pull_request` so this workflow file from the
   # PR branch is what runs. Same-repo PRs can still post comments with the
-  # `pull-requests: write` permission below. Fork PRs would need
-  # `pull_request_target` because `GITHUB_TOKEN` is read-only for those events.
+  # `pull-requests: write` permission below. Fork PRs need
+  # `benchmark-comment.yml` because `GITHUB_TOKEN` is read-only for those events.
   pull_request:
     branches: [master]
 
